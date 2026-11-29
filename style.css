@@ -1,13 +1,18 @@
+@font-face {
+    font-family: 'Pixelify Sans';
+    src: url('./public/fonts/Pixelify_Sans/PixelifySans-VariableFont_wght.ttf') format('truetype');
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     text-transform: lowercase;
-    font-family: system-ui,
-        -apple-system,
-        "Segoe UI",
-        Roboto,
-        sans-serif;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 18px;
 }
 
 body {
