@@ -1,73 +1,137 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-        <title>MIRRR | Full Stack Developer Portfolio</title>
-        <meta
-            name="description"
-            content="Welcome to MIRRR's portfolio – A full stack developer showcasing projects, skills, and experience in web development, UI/UX design, and more."
-        />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Welcome to MIRRR's portfolio - A full stack developer showcasing projects, skills, and experience in web development, and more." />
 
-        <!-- <link rel="icon" type="image/ico" href="/favicon.ico" /> -->
-        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-        <link
-            rel="icon"
-            type="image/png"
-            sizes="16x16"
-            href="/favicon-16x16.png"
-        />
-        <link
-            rel="icon"
-            type="image/png"
-            sizes="32x32"
-            href="/favicon-32x32.png"
-        />
-        <link
-            rel="apple-touch-icon"
-            sizes="180x180"
-            href="/apple-touch-icon.png"
-        />
-        <link rel="manifest" href="/site.webmanifest" />
-        <meta name="theme-color" content="#000000" />
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="MIRRR | Full Stack Developer" />
+    <meta property="og:description" content="Explore MIRRR's projects, skills, and experience in web development." />
+    <meta property="og:image" content="https://mirrr.uz/assets/preview.png" />
+    <meta property="og:url" content="https://mirrr.uz" />
+    <meta property="og:type" content="website" />
 
-        <!-- Open Graph Meta Tags -->
-        <meta
-            property="og:title"
-            content="MIRRR | Full Stack Developer Portfolio"
-        />
-        <meta
-            property="og:description"
-            content="Explore MIRRR's projects, skills, and experience in web development."
-        />
-        <meta
-            property="og:image"
-            content="https://mirrr.uz/assets/preview.png"
-        />
-        <meta property="og:url" content="https://mirrr.uz" />
-        <meta property="og:type" content="website" />
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MIRRR | Full Stack Developer" />
+    <meta name="twitter:description" content="Explore MIRRR's projects, skills, and experience in web development." />
+    <meta name="twitter:image" content="https://mirrr.uz/assets/preview.png" />
 
-        <!-- Twitter Meta Tags -->
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta
-            name="twitter:title"
-            content="MIRRR | Full Stack Developer Portfolio"
-        />
-        <meta
-            name="twitter:description"
-            content="Explore MIRRR's projects, skills, and experience in web development."
-        />
-        <meta
-            name="twitter:image"
-            content="https://mirrr.uz/assets/preview.png"
-        />
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://mirrr.uz" />
 
-        <!-- Canonical URL -->
-        <link rel="canonical" href="https://mirrr.uz" />
-    </head>
-    <body>
-        <div id="root"></div>
-        <script type="module" src="/src/main.jsx"></script>
-    </body>
+    <!-- <link rel="icon" type="image/ico" href="/favicon.ico" /> -->
+    <link rel="icon" type="image/x-icon" href="./public/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./public/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./public/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./public/apple-touch-icon.png" />
+    <link rel="manifest" href="./public/site.webmanifest" />
+    <meta name="theme-color" content="#2e2e2e" />
+
+    <!-- Custom css -->
+    <link rel="stylesheet" href="style.css">
+    <title>MIRRR | Full Stack Developer</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="./public/logo.png" alt="mirrr logo">
+            <br>
+            <img src="./public/assets/mirrr.svg" alt="">
+        </div>
+
+    </header>
+
+    <main>
+        <section id="about">
+            <p>
+                Hi, I'm Mirsolih (mirrr). I'm a full-stack web developer and teacher. I build websites and apps, and I
+                enjoy
+                sharing
+                what I know with others.
+            </p>
+            <p>
+                My path started in bioorganic chemistry, and I later moved into software development. Today I teach web
+                development and build full-stack projects.
+            </p>
+            <p>
+                If you enjoy my articles, <a href="https://blog.mirrr.uz" target="_blank" rel="noopener noreferrer">read
+                    more on my blog</a>.
+            </p>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <table>
+                <caption>Job & education story</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Date</th>
+                        <th scope="col">Activity</th>
+                        <th scope="col">Position</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2026 – Present</td>
+                        <td>Al-Farğoniy Education</td>
+                        <td>Full-stack web developer & teacher</td>
+                    </tr>
+
+                    <tr>
+                        <td>2025 - 2026</td>
+                        <td>First Coder Group</td>
+                        <td>Full-stack web developer</td>
+                    </tr>
+
+                    <tr>
+                        <td>2022 - 2025</td>
+                        <td>Institute of Bioorganic Chemistry</td>
+                        <td>Lab technician & bioinformatician</td>
+                    </tr>
+
+                    <tr>
+                        <td>2021</td>
+                        <td>PDP IT Academy</td>
+                        <td>Frontend developer course</td>
+                    </tr>
+
+                    <tr>
+                        <td>2018 - 2022</td>
+                        <td>National University of Uzbekistan</td>
+                        <td>Bachelor's degree</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            If you want to work together or just say hello, you can find me on the links below.
+        </p>
+
+        <nav aria-label="Social media">
+            <ul class="social-links">
+                <li>
+                    <a href="https://github.com/mirrrjr" target="_blank" rel="noopener noreferrer">GitHub<span
+                            class="visually-hidden"> (opens in a new tab)</span></a>
+                </li>
+                <li>
+                    <a href="https://t.me/bettercallmirr" target="_blank" rel="noopener noreferrer">Telegram<span
+                            class="visually-hidden"> (opens in a new tab)</span></a>
+                </li>
+                <li>
+                    <a href="https://bsky.app/profile/mirrr.uz" target="_blank" rel="noopener noreferrer">Bluesky<span
+                            class="visually-hidden"> (opens in a new tab)</span></a>
+                </li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+
 </html>
